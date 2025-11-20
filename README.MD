@@ -1,6 +1,8 @@
 Multi-Threaded Robot Simulator
 ================================
 
+*Advanced Topics in Programming – Course Project*
+
 IDs: 209325380, 207195280  
 Usernames: shahafh, amitstein  
 
